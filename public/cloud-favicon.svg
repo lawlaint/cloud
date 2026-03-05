@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cloud favicon">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#163766" />
+      <stop offset="1" stop-color="#127a97" />
+    </linearGradient>
+    <linearGradient id="cloud" x1="18" y1="20" x2="44" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fdff" />
+      <stop offset="1" stop-color="#cde8ff" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)" />
+  <path
+    d="M22 40c-4.42 0-8-3.36-8-7.5 0-3.66 2.8-6.7 6.5-7.35.96-4.1 4.8-7.15 9.42-7.15 4.7 0 8.57 3.16 9.45 7.36 3.8.42 6.63 3.38 6.63 7.14 0 4.14-3.58 7.5-8 7.5H22z"
+    fill="url(#cloud)"
+  />
+  <circle cx="24" cy="32.5" r="2" fill="#0f5f87" opacity="0.8" />
+  <circle cx="31" cy="32.5" r="2" fill="#0f5f87" opacity="0.8" />
+  <circle cx="38" cy="32.5" r="2" fill="#0f5f87" opacity="0.8" />
+</svg>
